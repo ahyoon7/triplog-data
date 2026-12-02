@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "제주",
+    "summary": "제주의 아름다운 자연과 푸른 바다를 만나는 여행",
+    "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/seongsan.webp",
+    "spots": [
+      {
+        "id": 1,
+        "name": "성산일출봉",
+        "category": "자연",
+        "description": "아름다운 일출과 웅장한 분화구를 볼 수 있는 제주 대표 명소입니다.",
+        "address": "제주특별자치도 서귀포시 성산읍 일출로 284-12",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/seongsan.webp"
+      },
+      {
+        "id": 2,
+        "name": "협재 해수욕장",
+        "category": "해변",
+        "description": "맑고 푸른 바다와 하얀 모래사장이 아름다운 해변입니다.",
+        "address": "제주특별자치도 제주시 한림읍 한림로 329-10",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/hyeopjae.webp"
+      },
+      {
+        "id": 3,
+        "name": "카멜리아힐",
+        "category": "정원",
+        "description": "계절마다 다양한 꽃과 식물을 만날 수 있는 아름다운 정원입니다.",
+        "address": "제주특별자치도 서귀포시 안덕면 병악로 166",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/camellia.webp"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "부산",
+    "summary": "아름다운 해변과 다채로운 문화를 즐기는 여행",
+    "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/haeundae.jpg",
+    "spots": [
+      {
+        "id": 4,
+        "name": "해운대 해수욕장",
+        "category": "해변",
+        "description": "넓은 백사장과 푸른 바다가 매력적인 부산의 대표 해변입니다.",
+        "address": "부산광역시 해운대구 해운대해변로 264",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/haeundae.jpg"
+      },
+      {
+        "id": 5,
+        "name": "감천 문화 마을",
+        "category": "문화",
+        "description": "알록달록한 집들과 골목길이 어우러진 문화마을입니다.",
+        "address": "부산광역시 사하구 감내2로 203",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/gamcheon.jpg"
+      },
+      {
+        "id": 6,
+        "name": "광안리 해수욕장",
+        "category": "야경",
+        "description": "광안대교의 아름다운 야경을 감상할 수 있는 해변입니다.",
+        "address": "부산광역시 수영구 광안해변로 219",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/gwangalli.jpg"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "서울",
+    "summary": "전통과 현대가 어우러진 특별한 도시 여행",
+    "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/gyeongbokgung.jpg",
+    "spots": [
+      {
+        "id": 7,
+        "name": "경복궁",
+        "category": "역사",
+        "description": "조선 왕조의 역사를 간직한 대표 궁궐입니다.",
+        "address": "서울특별시 종로구 사직로 161",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/gyeongbokgung.jpg"
+      },
+      {
+        "id": 8,
+        "name": "남산 서울 타워",
+        "category": "전망",
+        "description": "서울의 풍경을 한눈에 감상할 수 있는 전망 명소입니다.",
+        "address": "서울특별시 용산구 남산공원길 105",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/namsan.webp"
+      },
+      {
+        "id": 9,
+        "name": "북촌 한옥 마을",
+        "category": "전통",
+        "description": "전통 한옥과 골목길이 아름답게 보존된 마을입니다.",
+        "address": "서울특별시 종로구 북촌로 37",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/bukchon.jpg"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "속초",
+    "summary": "웅장한 산과 시원한 동해 바다를 즐기는 여행",
+    "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/seoraksan.webp",
+    "spots": [
+      {
+        "id": 10,
+        "name": "설악산",
+        "category": "자연",
+        "description": "웅장한 산세와 계절마다 다른 풍경을 자랑하는 국립공원입니다.",
+        "address": "강원특별자치도 속초시 설악산로 833",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/seoraksan.webp"
+      },
+      {
+        "id": 11,
+        "name": "속초 해수욕장",
+        "category": "해변",
+        "description": "시원한 바다와 산책로가 매력적인 해변입니다.",
+        "address": "강원특별자치도 속초시 해오름로 190",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/sokcho_beach.jpg"
+      },
+      {
+        "id": 12,
+        "name": "영금정",
+        "category": "전망",
+        "description": "바다 위 정자에서 동해의 풍경을 감상할 수 있습니다.",
+        "address": "강원특별자치도 속초시 영금정로 43",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/yeonggeumjeong.webp"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "경주",
+    "summary": "신라의 역사와 문화를 만나는 역사 여행",
+    "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/donggung.webp",
+    "spots": [
+      {
+        "id": 13,
+        "name": "동궁과 월지",
+        "category": "역사",
+        "description": "밤이 되면 연못에 비친 궁궐의 모습이 아름다운 유적지입니다.",
+        "address": "경상북도 경주시 원화로 102",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/donggung.webp"
+      },
+      {
+        "id": 14,
+        "name": "첨성대",
+        "category": "역사",
+        "description": "신라 시대에 만들어진 동양에서 가장 오래된 천문대입니다.",
+        "address": "경상북도 경주시 첨성로 169-5",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/cheomseongdae.webp"
+      },
+      {
+        "id": 15,
+        "name": "불국사",
+        "category": "역사",
+        "description": "신라 불교문화의 아름다움을 간직한 유서 깊은 사찰입니다.",
+        "address": "경상북도 경주시 불국로 385",
+        "img_src": "https://raw.githubusercontent.com/ahyoon7/triplog-data/main/bulguksa.webp"
+      }
+    ]
+  }
+]
